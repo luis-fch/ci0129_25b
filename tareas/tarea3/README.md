@@ -6,7 +6,7 @@
   - [Descripción de la tarea](#descripci%C3%B3n-de-la-tarea)
     - [Algoritmos a implementar](#algoritmos-a-implementar)
     - [Comparativa a realizar](#comparativa-a-realizar)
-  - [Prerequisitos](#prerequisitos)
+  - [Prerrequisitos](#prerrequisitos)
   - [Uso](#uso)
 
 <!-- /TOC -->

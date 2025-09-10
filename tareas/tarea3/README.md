@@ -33,7 +33,7 @@ Compare en términos de tiempos y espacio promedio al menos 20 ejecuciones para 
 
 No mida tiempos de entrada y salida, solo de procesamiento.
 
-## Prerequisitos
+## Prerrequisitos
 
 - Python 3.12 o superior.
 - uv.

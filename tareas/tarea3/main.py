@@ -40,7 +40,6 @@ def is_solvable(state: np.ndarray) -> bool:
     return inversions % 2 == 0
 
 
-# TODO: Add time tracking either here or preferably in each algorithm module since the I/O operations shouldn't be counted in the time.
 def main():
     goal_state: np.ndarray = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 0]])
     # Generate a random initial state on each run

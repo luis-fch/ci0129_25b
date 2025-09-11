@@ -1,7 +1,7 @@
 import timeit
 
 import numpy as np
-from algoritmos import ids
+from algoritmos import ids, ids_star
 
 
 def get_inversions_count(state: np.ndarray) -> int:
@@ -47,17 +47,27 @@ def main():
         initial_state: np.ndarray = np.random.permutation(9).reshape((3, 3))
         if is_solvable(initial_state):
             break
-    print(f"Initial State:\n{initial_state}")
+    print(f"Initial State:\n{initial_state}", end="\n\n")
 
     # IDS
     print("Searching solution using IDS...")
     start_time = timeit.default_timer()
-    result = ids.iterative_deepening_search(initial_state, goal_state)
+    result_ids = ids.iterative_deepening_search(initial_state, goal_state)
     time = timeit.default_timer() - start_time
-    if result is None:
+    if result_ids is None:
         print("No solution found.")
     else:
-        print(f"Solution path: {result} found in {time:.6f} seconds.")
+        print(f"Solution path: {result_ids} found in {time:.6f} seconds.", end="\n\n")
+
+    # IDA*
+    print("Searching solution using IDA*...")
+    start_time = timeit.default_timer()
+    result_ids_star = ids_star.iterative_deepening_astar(initial_state, goal_state)
+    time = timeit.default_timer() - start_time
+    if result_ids_star is None:
+        print("No solution found.")
+    else:
+        print(f"Solution path: {result_ids_star} found in {time:.6f} seconds.")
 
 
 if __name__ == "__main__":

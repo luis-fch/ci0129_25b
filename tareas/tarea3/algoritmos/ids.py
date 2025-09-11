@@ -5,7 +5,7 @@ This module implements the Iterative Deepening Search (IDS) algorithm for the 8-
 import numpy as np
 
 MOVEMENTS: dict = {"right": (0, 1), "left": (0, -1), "down": (1, 0), "up": (-1, 0)}
-GRID_LENGTH: int = 3 # 3x3 grid
+GRID_LENGTH: int = 3  # 3x3 grid
 
 
 def is_valid_move(x: int, y: int) -> bool:

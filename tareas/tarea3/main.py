@@ -1,3 +1,5 @@
+import timeit
+
 import numpy as np
 from algoritmos import ids
 
@@ -47,11 +49,16 @@ def main():
         if is_solvable(initial_state):
             break
     print(f"Initial State:\n{initial_state}")
-    result: list[str] | None = ids.iterative_deepening_search(initial_state, goal_state)
+
+    # IDS
+    print("Searching solution using IDS...")
+    start_time = timeit.default_timer()
+    result = ids.iterative_deepening_search(initial_state, goal_state)
+    time = timeit.default_timer() - start_time
     if result is None:
         print("No solution found.")
     else:
-        print(f"Solution found: {result}")
+        print(f"Solution path: {result} found in {time:.6f} seconds.")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,12 @@ This module implements the Iterative Deepening A* (IDA*) search algorithm using 
 
 import numpy as np
 
-from algoritmos.utilities import MOVEMENTS, find_zero_indices, is_valid_move
+from algoritmos.utilities import (
+    GRID_LENGTH,
+    MOVEMENTS,
+    find_zero_indices,
+    is_valid_move,
+)
 
 
 def manhattan_distance(state: np.ndarray, goal_state: np.ndarray) -> int:
@@ -17,8 +22,8 @@ def manhattan_distance(state: np.ndarray, goal_state: np.ndarray) -> int:
     :return: Manhattan distance
     """
     distance = 0
-    for i in range(3):
-        for j in range(3):
+    for i in range(GRID_LENGTH):
+        for j in range(GRID_LENGTH):
             if state[i, j] != 0:  # Skip the blank tile
                 goal_position = np.argwhere(goal_state == state[i, j])[0]
                 distance += abs(i - goal_position[0]) + abs(j - goal_position[1])
@@ -61,6 +66,7 @@ def iterative_deepening_astar(
         :param depth: Cost to reach the current state (g(n))
         :param path: List of moves taken to reach the current state
         :param visited: Set of visited states to avoid cycles
+        :param threshold: Current threshold for f(n)
         :return: List of moves to reach the goal state or None if no solution is found
         """
         f = f_cost(state, depth, goal)

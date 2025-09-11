@@ -80,10 +80,8 @@ def iterative_deepening_search(
 
     depth = 0
     while True:
-        print(f"Current depth: {depth}", end="\r")
         visited = {tuple(initial.flatten())}
         result = dls(initial, depth, [], visited)
         if result is not None:
-            print()
             return result
         depth += 1

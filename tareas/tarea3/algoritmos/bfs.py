@@ -92,6 +92,9 @@ def bfs(start):
 def greedy(start, h=h_manhattan):
     """
     BFS voraz (Greedy) para encontrar el camino desde el estado inicial hasta el estado objetivo.
+
+    :param start: Estado inicial como una tupla de 9 elementos.
+    :param h: Función heurística a utilizar (por defecto es h_manhattan
     """
     t0 = time.perf_counter()
     pq = [(h(start), start)]

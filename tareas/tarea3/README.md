@@ -36,7 +36,7 @@ No mida tiempos de entrada y salida, solo de procesamiento.
 ## Prerrequisitos
 
 - Python 3.12 o superior.
-- uv.
+- uv 0.8.11 o superior.
 
 Esta tarea utiliza *uv* como gestor de paquetes y dependencias. Para instalar *uv*, puede referirse a la [documentación oficial](https://docs.astral.sh/uv/) o ejecutar el siguiente comando:
 
@@ -55,8 +55,12 @@ Para instalar las dependencias del proyecto y crear el entorno virtual, ejecute:
 uv sync
 ```
 
-Para correr el `main.py`, use:
+Para probar la implementación de los algoritmos, ejecute:
 
 ```bash
-uv run main.py
+cd tareas/tarea3
+# BFS y BFS con heurística
+uv run bfs_main.py
+# IDS e IDS* con heurística
+uv run ids_main.py
 ```

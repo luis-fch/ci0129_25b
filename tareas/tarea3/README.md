@@ -58,7 +58,6 @@ uv sync
 Para probar la implementación de los algoritmos, ejecute:
 
 ```bash
-cd tareas/tarea3
 # BFS y BFS con heurística
 uv run bfs_main.py
 # IDS e IDS* con heurística

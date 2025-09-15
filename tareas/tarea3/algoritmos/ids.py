@@ -4,7 +4,7 @@ This module implements the Iterative Deepening Search (IDS) algorithm for the 8-
 
 import numpy as np
 
-from algoritmos.utilities import MOVEMENTS, find_zero_indices, is_valid_move
+from algoritmos.ids_utils import MOVEMENTS, find_zero_indices, is_valid_move
 
 
 def iterative_deepening_search(

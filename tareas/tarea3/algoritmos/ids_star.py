@@ -4,7 +4,7 @@ This module implements the Iterative Deepening A* (IDA*) search algorithm using 
 
 import numpy as np
 
-from algoritmos.utilities import (
+from algoritmos.ids_utils import (
     GRID_LENGTH,
     MOVEMENTS,
     find_zero_indices,
